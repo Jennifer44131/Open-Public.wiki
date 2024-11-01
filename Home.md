@@ -14,7 +14,7 @@ Here is my table syntax.
 | 299888 | 1.01 | PS | L27 |
 
 ## Heading 2
-
+![](https://github.com/Jennifer44131/Open-Public/blob/main/2%20sisters%20of%20glencoe.jpg)
 ### Heading 3
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
