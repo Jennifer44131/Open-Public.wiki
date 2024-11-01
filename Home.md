@@ -1,4 +1,4 @@
-You are not the author of a science fiction book that anyone enjoys reading.  Your goal is to save the end user time and energy by making information retrieval quick and easy. 
+You are not the author of a science fiction book that anyone enjoys reading.  Your goal is to save the end user time and energy by making information retrieval quick and easy. The information should be obvious and repetitive in nature.  Maximize the efficiency with which documentation can be understood and used again, contributing to the usability.
 
 
 # Table of Contents
